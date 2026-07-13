@@ -1,0 +1,468 @@
+Section,Field ID,Metric,Unit,"Acc
+2022-23","Acc
+2023-24","Acc
+2024-25","Ambuja
+2022-23","Ambuja
+2023-24","Ambuja
+2024-25","Birla
+2022-23","Birla
+2023-24","Birla
+2024-25"
+Section A,A01,CIN,text,L26940MH1936PLC002515,L26940GJ1936PLC149771,L26940GJ1936PLC149771,L26942GJ1981PLC004717,L26942GJ1981PLC004717,L26942GJ1981PLC004717,L321345AS1996PLC001785,L01132WB1919PLC003334,—
+,A02,Company Name,text,"ACC Limited
+Year of incorp",ACC Limited,ACC Limited,Year of incorp,Ambuja Cements Limited,Ambuja Cements Limited,Birla Corporation Limited,Birla Corporation Limited,—
+,A03,Reporting Year,FY,2022-23,2023-24,2024-25,2022-23,2023-24,2024-25,2022-23,2023-24,2024-25
+,A04,Stock Exchange Listing,text,"Bombay Stock Exchange Limited, National Stock Exchange of India","BSE Limited, National Stock Exchange of India Limited","NSE, BSE",—,"NSE, BSE, Luxembourg Exchange",—,"BSE, NSE","BSE, NSE",—
+,A05,Paid-up Capital INR Cr,INR Cr,187.79,187.79,1877872630,397.13,2439.53,4926246956,770053470,12,—
+,A06,Net Worth INR Cr,INR Cr,14043,16022,18271,28505.54,37007,48606,4216.87,6673.77,—
+,A07,Turnover INR Cr,INR Cr,—,19952,20594,—,17919,18857,5441.19,9662.72,—
+,A08,Total Employees,number,100,2202,94,2989,3297,3599,—,—,—
+,A09,Male Employees,number,16,28,20,18,10,25,1435,—,—
+,A10,Female Employees,number,16,28,20,18,10,25,—,—,—
+,A11,Differently Abled Employees,number,16,20,20,2819,21,18,19,21,—
+,A12,Total Workers,number,2203,1682,298,1372,1033,910,10321,—,—
+,A13,Male Workers,number,16,28,20,18,8980,25,100,—,—
+,A14,Female Workers,number,16,28,20,18,8980,25,—,—,—
+,A15,Differently Abled Workers,number,2203,21,298,99,21,18,19,21,—
+,A16,Number of Plants,number,26,7,5,54,6,108256,8,18,1
+,A17,Number of Offices,number,121,19,17,6,0,19,1,1,1
+,A18,Export % of Turnover,%,100,1,18,2,1,96,—,—,—
+,A19,Women in Workforce %,%,93.82,—,60,96.7,—,—,—,—,—
+,A20,CSR Applicable,Y/N,Yes,Yes,Yes,—,Yes,—,Yes,—,Yes
+,A21,R&D Capex % of Turnover,%,1.05,2.3,2.3,0.04,1,—,—,2,—
+,A22,R&D Opex % of Turnover,%,—,—,—,—,—,—,—,—,—
+,A23,Turnover Rate Employees %,%,16.52,28.75,20.44,18.76,27.89,25.58,—,—,—
+,A24,Turnover Rate Workers %,%,4.65,20.3,12.05,4.65,—,14.32,—,—,—
+,A25,Number of Subsidiaries,number,—,—,—,—,—,—,—,—,—
+Section B,B01,CSR Spend INR Cr,INR Cr,—,50000000,—,—,—,—,—,—,—
+,B02,CSR Obligation INR Cr,INR Cr,2,200,—,—,—,—,—,2,—
+,B03,R&D Spend INR Cr,INR Cr,—,45000000,—,—,—,—,—,5000,—
+,B04,Board Size,number,2,21,8,8,21,8,9,9,—
+,B05,Independent Directors %,%,—,50,18,—,—,—,—,33.3,—
+,B06,Women Directors %,%,—,40,—,—,—,—,—,22.2,—
+,B07,Board Meetings per Year,number,—,12,—,—,—,—,—,8,—
+,B08,POSH Cases Filed,number,0,—,0,—,—,9,—,3,—
+,B09,POSH Cases Resolved,number,0,—,—,—,—,—,—,2,—
+,B10,Policies Covering All Principles,Y/N,Yes,Yes,Yes,Yes,Yes,Yes,—,Yes,—
+,B11,Governance Body Oversight on ESG,Y/N,No,Yes,—,—,—,—,—,Yes,—
+,B12,Performance Review Against ESG,Y/N,No,Yes,—,—,—,—,—,Yes,—
+,B13,ESG Targets / Goals Set,Y/N,No,Yes,—,—,—,—,—,Yes,—
+,B14,Training on NGRBC Principles %,%,—,75,—,—,—,—,—,50,—
+,B15,Complaints on Principles (Total),number,1,1,1,1,1,1,1,1,1
+,B16,Whistleblower Policy,Y/N,Yes,Yes,—,—,—,—,—,Yes,—
+,B17,Supply Chain Sustainability Policy,Y/N,No,Yes,—,—,—,—,—,—,—
+,B18,CEO Pay Ratio (CEO:Median),ratio,—,20,—,—,—,—,—,—,—
+,B19,Material Issues Identified,number,5,26,2,4,6,2,—,—,—
+,B20,Assessment of Value Chain Partners,%,—,—,—,—,—,—,90,90,0
+Section C — PP1,P1_01,Fines for Law Violations INR,INR,7,100,100,50,50,50,—,—,—
+,P1_02,Non-Monetary Sanctions,number,—,—,—,—,—,—,—,—,—
+,P1_03,Convictions / Prosecutions,number,—,—,0,—,0,—,—,—,—
+,P1_04,Anti-Corruption Policy,Y/N,—,—,Yes,Yes,Yes,Yes,—,Yes,—
+,P1_05,Anti-Corruption Training Coverage %,%,—,—,—,100,45.6,—,100,45.2,—
+,P1_06,Anti-Corruption Training – Directors %,%,—,—,—,—,50,—,—,80,—
+,P1_07,Conflict of Interest Cases,number,2022,—,2024,2022,7,8,2,7,7
+,P1_08,Corruption Complaints Received,number,9,9,5,—,12,—,—,75,—
+,P1_09,Corruption Complaints Resolved,number,—,—,—,—,—,—,—,60,—
+,P1_10,Related Party Transactions (Total INR Cr),INR Cr,—,—,—,—,523,—,—,—,—
+,P1_11,Awareness Training on Code of Conduct %,%,—,—,5,100,65.4,—,100,70,—
+,P1_12,Directors Training on Governance %,%,—,—,—,—,87.5,—,—,100,—
+,P1_13,Complaints Reported via Whistleblower,number,—,—,—,177,40,—,8,9,—
+,P1_14,Whistleblower Complaints Resolved,number,—,—,—,—,38,—,—,65,—
+,P1_15,Compliance to Laws %,%,—,—,—,—,92.7,—,—,90,—
+,P1_16,Legal Proceedings Pending,number,—,—,—,—,2,—,—,—,—
+,P1_17,Lobbying / Policy Advocacy Spend INR,INR,—,—,—,—,—,—,—,—,—
+,P1_18,Political Contributions INR,INR,—,—,—,—,—,—,—,—,—
+,P1_19,Intellectual Property Disputes,number,—,—,—,—,—,0,—,0,—
+,P1_20,Corrective Actions Taken,number,1,1,8,189,—,13,—,—,—
+Section C — PP2,P2_01,Recycled Input Material %,%,—,—,—,35,—,—,—,—,—
+,P2_02,Products Reclaimed %,%,—,—,—,—,—,—,—,—,—
+,P2_03,EPR Applicable,Y/N,—,—,—,—,—,—,—,No,—
+,P2_04,EPR Collection Target %,%,—,—,—,—,—,—,—,—,—
+,P2_05,EPR Collection Achieved %,%,—,—,—,—,—,—,—,—,—
+,P2_06,Life Cycle Assessment Conducted,Y/N,—,—,—,—,—,—,—,Yes,—
+,P2_07,LCA Products Covered %,%,—,—,—,—,—,—,—,—,—
+,P2_08,Sustainable Packaging %,%,—,—,—,—,—,—,—,—,—
+,P2_09,Products with Environmental Labels,number,—,0,—,—,—,—,0,—,—
+,P2_10,ISO 14001 Certified Sites,number,—,0,—,—,—,—,—,—,—
+,P2_11,Green Building Certifications,number,—,0,—,—,—,—,—,—,—
+,P2_12,Product Environmental Incidents,number,0,0,0,0,—,—,0,0,0
+,P2_13,Plastic Waste Collected MT,MT,—,—,—,—,—,—,—,—,—
+,P2_14,E-Waste Collected MT,MT,—,—,—,—,—,—,—,—,—
+,P2_15,Extended Warranty Offered,Y/N,—,—,—,—,—,—,—,No,—
+,P2_16,Supplier ESG Assessment %,%,—,—,—,—,—,—,—,—,—
+,P2_17,Suppliers with Environmental Violations,number,—,0,0,—,0,—,—,—,0
+,P2_18,Green Procurement Spend %,%,—,—,—,—,—,—,—,—,40.2
+,P2_19,Certified Organic / Fair-Trade Input %,%,—,—,—,—,—,—,—,—,—
+,P2_20,Carbon Footprint of Products tCO2e per Unit,tCO2e/unit,—,—,—,—,—,—,—,—,—
+,P2_21,Hazardous Chemical Substitution %,%,—,—,—,—,—,—,—,—,53.1
+,P2_22,Sustainable Agriculture Sourcing %,%,—,—,—,—,—,—,—,—,60
+,P2_23,Remanufactured / Repaired Products %,%,—,—,—,—,—,—,—,—,7.8
+,P2_24,Product Carbon Neutral Certified,number,—,0,0,—,—,—,—,—,500
+,P2_25,Take-Back Scheme Volumes MT,MT,—,—,—,—,—,—,—,—,—
+Section C — PP3,P3_01,Employee Health Insurance Coverage %,%,100,10,100,0.95,100,0.28,—,—,—
+,P3_02,Employee Accident Insurance Coverage %,%,100,10,100,0.95,—,—,—,—,—
+,P3_03,Employee Maternity Benefits Coverage %,%,—,—,—,—,—,—,—,—,—
+,P3_04,Employee Paternity Benefits Coverage %,%,—,—,—,—,—,—,—,—,—
+,P3_05,Day Care Facilities Coverage %,%,—,—,—,—,—,—,—,—,—
+,P3_06,PF / Retirement Benefit Coverage % Employees,%,100,100,100,100,100,100,—,—,—
+,P3_07,PF / Retirement Benefit Coverage % Workers,%,100,100,100,100,100,100,—,—,—
+,P3_08,Lost Time Injury Frequency Rate (Employees),LTIFR,—,0.38,0.49,0.33,0.23,0.23,—,—,—
+,P3_09,Lost Time Injury Frequency Rate (Workers),LTIFR,0.22,62,0.49,0.26,0.42,3,—,—,—
+,P3_10,Total Recordable Injury Rate Employees,TRIR,5,5,3,13,3,5,1,—,—
+,P3_11,Fatalities Employees,number,0,0,0,0,0,13,11,11,11
+,P3_12,Fatalities Workers,number,9,0,13,21,0,13,—,2,2
+,P3_13,High Consequence Injuries Employees,number,—,—,—,—,—,—,—,—,—
+,P3_14,High Consequence Injuries Workers,number,—,—,—,—,—,—,—,—,—
+,P3_15,Near Miss Incidents,number,—,—,—,—,—,—,—,—,—
+,P3_16,Safety Training Hours per Employee,hours,—,—,—,—,—,—,—,—,—
+,P3_17,Occupational Health Checks Coverage %,%,—,—,—,—,—,—,—,—,—
+,P3_18,Employee Training Hours (Average),hours,—,—,—,—,—,—,—,—,—
+,P3_19,Employee Training Coverage %,%,53,100,67,100,—,—,100,—,—
+,P3_20,Skill Upgradation Training %,%,—,—,—,—,—,—,—,—,—
+,P3_21,Employee Wages Above Minimum Wage %,%,0,10,0,100,10,0,0,—,—
+,P3_22,Worker Wages Above Minimum Wage %,%,—,—,—,—,—,—,—,—,—
+,P3_23,Median Employee Salary INR,INR,2,4,4,2883,4,4,2000000,—,2
+,P3_24,Equal Remuneration Policy,Y/N,—,—,—,—,—,—,—,—,—
+,P3_25,Parental Leave – Employees Availed,number,401,6,2024,401,6,6,6,—,—
+,P3_26,Return to Work After Parental Leave %,%,100,—,100,100,—,—,—,—,—
+,P3_27,Employee Turnover Rate %,%,—,—,—,—,—,—,—,—,—
+,P3_28,Employee Satisfaction Score,score,—,11,11,—,11,11,—,—,—
+,P3_29,Union Membership %,%,—,—,—,—,30.2,—,—,—,—
+,P3_30,Collective Bargaining Agreements Coverage %,%,—,—,—,—,85.6,—,—,—,—
+,P3_31,Physical Safety Incidents,number,2022,2023,2024,22,124,—,—,—,—
+,P3_32,Medical Treatment Cases,number,—,0,—,—,56,—,—,—,—
+,P3_33,Absenteeism Rate %,%,—,—,—,—,5.7,—,—,—,—
+,P3_34,Workers' Compensation Claims,number,—,0,—,—,145,—,—,—,—
+,P3_35,Grievances Filed Employees,number,3,3,8,2,7,8,10,—,123
+,P3_36,Grievances Resolved Employees,number,—,0,—,—,190,—,—,—,105
+,P3_37,Grievances Filed Workers,number,—,—,—,—,250,—,—,—,150
+,P3_38,Discrimination Complaints,number,—,0,0,—,3,0,—,—,4
+,P3_39,Rehabilitation after Injury Cases,number,8,0,—,2,5,—,—,—,35
+,P3_40,Contract Workers Health Insurance %,%,—,—,—,—,—,—,—,—,65.3
+,P3_41,Internal Complaints Committee (ICC) Formed,Y/N,—,Yes,Yes,—,Yes,—,—,—,Yes
+,P3_42,Employee NPS Score,score,—,—,—,—,32,—,—,—,—
+,P3_43,Internship / Apprentices Count,number,—,—,—,—,60,—,—,—,25
+,P3_44,Persons with Disability Hired,number,2016,2016,2016,2016,2016,2016,2016,2016,2
+,P3_45,Equal Opportunity Employer Policy,Y/N,YES,Yes,Yes,—,Yes,—,—,—,Yes
+,P3_46,Safety Audits per Year,number,—,—,—,—,—,—,—,—,5
+,P3_47,Voluntary Separation Scheme Availed,number,—,—,—,—,—,—,—,—,8
+,P3_48,Contractual Workers Converted to Permanent,number,—,—,—,—,—,—,—,—,12
+,P3_49,Average Pay Increment %,%,—,—,—,—,—,18,—,—,5.6
+,P3_50,Flexi-Work / Work-from-Home Eligible %,%,—,—,—,—,—,—,—,—,—
+Section C — PP4,P4_01,CSR Projects Beneficiaries,number,413,—,25,185,2023,25,2022,56893,0
+,P4_02,CSR Geographic Reach (Districts),number,—,—,—,—,—,—,—,24,—
+,P4_03,Community Grievances Filed,number,—,—,4,3,4,4,4,4,—
+,P4_04,Community Grievances Resolved,number,—,—,—,—,—,—,—,745,—
+,P4_05,Stakeholder Engagement Sessions,number,3,—,—,3,—,—,—,117,—
+,P4_06,Investor Grievances Filed,number,—,—,—,177,—,—,—,3,—
+,P4_07,Investor Grievances Resolved,number,—,—,—,—,—,—,—,32,—
+,P4_08,SHG / Women Groups Supported,number,—,—,—,—,—,127,4,4786,—
+,P4_09,Farmers / Agriculture Beneficiaries,number,—,—,—,—,—,79,—,23456,—
+,P4_10,Local Hiring %,%,—,—,—,—,—,—,—,54.2,—
+,P4_11,Land Disputes with Communities,number,—,—,—,—,—,—,—,—,—
+,P4_12,Community Investment INR Cr (Beyond CSR),INR Cr,—,—,—,—,—,—,—,45,—
+,P4_13,Indigenous People Consultation,Y/N,—,—,—,—,—,—,—,Yes,No
+,P4_14,Supplier Diversity – Women-Owned Businesses %,%,—,—,—,—,—,—,—,35,—
+,P4_15,Social Impact Assessments Conducted,number,—,—,1,1,—,1,13,13,0
+Section C — PP5,P5_01,Human Rights Policy,Y/N,—,Yes,—,—,Yes,—,—,—,—
+,P5_02,Human Rights Training Coverage %,%,—,—,—,—,—,—,—,—,—
+,P5_03,Human Rights Complaints Filed,number,170,—,2,0,—,9,8,2,2
+,P5_04,Human Rights Complaints Resolved,number,—,—,—,—,—,—,—,—,—
+,P5_05,Child Labour Incidents,number,0,0,0,0,0,0,—,—,—
+,P5_06,Forced Labour Incidents,number,0,0,0,0,0,10,—,—,—
+,P5_07,Sexual Harassment Complaints,number,0,6,2,0,0,6,8,2013,2
+,P5_08,Sexual Harassment Complaints Resolved,number,—,—,—,—,—,—,—,—,—
+,P5_09,Wages Below Minimum Wage Cases,number,0,—,—,0,—,—,—,—,—
+,P5_10,Supply Chain HR Assessment %,%,—,—,—,—,—,—,—,—,—
+,P5_11,Supply Chain HR Violations Found,number,—,10,—,—,—,—,—,—,—
+,P5_12,Modern Slavery Incidents,number,—,—,—,—,—,—,—,—,—
+,P5_13,Trafficking Incidents,number,—,—,—,—,—,—,—,—,—
+,P5_14,Privacy Breach Incidents,number,—,—,0,—,—,0,—,—,—
+,P5_15,Discrimination Complaints by Type,number,0,9,0,0,0,9,8,9,—
+,P5_16,Rights of Migrant Workers Policy,Y/N,—,Yes,—,—,Yes,—,—,—,—
+,P5_17,Remediation Actions for HR Violations,number,—,—,—,—,—,—,—,—,—
+,P5_18,Internal HR Due Diligence Process,Y/N,—,Yes,—,—,Yes,—,conducted,—,—
+,P5_19,Third-Party HR Audits,number,0,—,—,0,—,—,—,—,—
+,P5_20,Remediation Spend on HR INR,INR,—,—,—,—,11,—,—,—,—
+Section C — PP6,P6_01,Scope 1 GHG tCO2e,tCO2e,2022,8,421,6,8,8,7,2023,—
+,P6_02,Scope 2 GHG tCO2e,tCO2e,2022,8,10,6,8,8,7,2023,—
+,P6_03,Scope 3 GHG tCO2e,tCO2e,305,—,—,305,—,—,2022,2023,—
+,P6_04,GHG Intensity tCO2e per Cr INR,tCO2e/Cr,—,1,506,—,581,1,—,—,—
+,P6_05,GHG Reduction Target %,%,—,—,—,—,—,—,—,—,—
+,P6_06,GHG Reduction Achieved %,%,—,—,—,—,—,—,—,—,—
+,P6_07,Total Energy Consumed GJ,GJ,—,0.000333,58426300,—,—,—,—,—,—
+,P6_08,Energy from Non-Renewables GJ,GJ,—,4500000,—,—,—,—,—,—,—
+,P6_09,Renewable Energy GJ,GJ,—,25000000,—,—,—,—,—,—,—
+,P6_10,Renewable Energy %,%,—,5.6,—,—,—,—,100,—,—
+,P6_11,Solar Energy GJ/MWh,GJ,—,15000000,—,—,—,—,—,—,—
+,P6_12,Wind Energy GJ/MWh,GJ,—,10000000,—,—,—,—,—,—,—
+,P6_13,Energy Intensity GJ per Cr INR,GJ/Cr,2022,2,2024,2022,0.0003,2,2022,3,—
+,P6_14,Energy Savings GJ,GJ,—,30000000,—,—,—,—,—,—,—
+,P6_15,Energy Reduction Target %,%,—,—,—,—,—,—,—,—,—
+,P6_16,Total Water Withdrawn ML,ML,—,100000000,—,—,—,—,—,—,—
+,P6_17,Water from Groundwater ML,ML,—,—,—,—,—,—,—,—,—
+,P6_18,Water from Surface Water ML,ML,—,95000000,—,—,—,—,—,—,—
+,P6_19,Third-Party Water ML,ML,—,5000000,—,—,—,—,—,—,—
+,P6_20,Water Recycled / Reused ML,ML,—,—,—,—,—,—,—,—,—
+,P6_21,Water Discharged ML,ML,—,—,—,—,—,—,—,—,—
+,P6_22,Total Water Consumed ML,ML,—,—,—,—,—,—,—,—,—
+,P6_23,Water Intensity ML per Cr INR,ML/Cr,6,1,0.48,0,0.031,2,—,—,—
+,P6_24,Water Positive / Neutral Commitment,Y/N,—,—,—,—,—,—,—,—,—
+,P6_25,Water Stressed Areas Operations %,%,—,—,—,—,—,—,—,—,—
+,P6_26,Zero Liquid Discharge Plants,number,—,2022,—,—,—,2024,4,—,4
+,P6_27,Total Waste Generated MT,MT,—,—,—,—,—,—,—,—,—
+,P6_28,Hazardous Waste Generated MT,MT,—,—,—,—,—,—,—,—,—
+,P6_29,Non-Hazardous Waste MT,MT,—,—,—,—,—,—,—,—,—
+,P6_30,Waste Recycled MT,MT,—,—,—,—,—,—,—,—,—
+,P6_31,Waste Recovered / Co-processed MT,MT,—,—,—,0,—,—,—,—,—
+,P6_32,Waste to Landfill MT,MT,—,—,—,—,—,—,—,—,—
+,P6_33,Waste Intensity MT per Cr INR,MT/Cr,—,0.003,0.0025,—,0.002,0.0016,—,—,—
+,P6_34,Waste Recycling Rate %,%,—,—,—,—,—,—,—,—,—
+,P6_35,Waste Diversion from Landfill %,%,—,—,—,—,—,—,—,—,—
+,P6_36,E-Waste Generated MT,MT,—,—,—,—,—,—,—,—,—
+,P6_37,Fly Ash Generated MT,MT,—,—,—,—,—,—,—,—,—
+,P6_38,Fly Ash Utilisation %,%,—,—,—,—,—,—,—,—,—
+,P6_39,Air NOx Emissions MT,MT,—,—,—,—,—,—,—,—,—
+,P6_40,Air SOx Emissions MT,MT,—,—,—,—,—,—,—,—,—
+,P6_41,Particulate Matter Emissions MT,MT,—,—,—,—,—,—,—,—,—
+,P6_42,VOC Emissions MT,MT,—,—,—,—,—,—,—,—,—
+,P6_43,CO Emissions MT,MT,—,—,—,0,—,—,—,—,—
+,P6_44,Mercury Emissions kg,kg,—,—,—,—,—,—,—,—,—
+,P6_45,Air Quality Compliance %,%,—,—,—,—,—,—,—,—,—
+,P6_46,Biodiversity Policy,Y/N,—,—,—,—,—,—,—,No,—
+,P6_47,Protected Area Adjacency,Y/N,—,—,—,—,—,—,—,—,—
+,P6_48,Biodiversity Incidents,number,—,—,—,—,—,—,—,—,—
+,P6_49,Species Affected,number,—,—,—,—,—,—,—,—,—
+,P6_50,Trees Planted,number,—,—,—,—,—,—,—,—,—
+,P6_51,Land Restored / Rehabilitated Ha,Ha,—,—,—,—,—,—,—,—,—
+,P6_52,Carbon Offset Purchased tCO2e,tCO2e,—,—,—,—,—,—,—,—,—
+,P6_53,Net Zero Target Year,year,2030,2050,2050,2030,2050,2050,—,2050,—
+,P6_54,Carbon Neutrality Achieved,Y/N,—,—,—,—,No,—,No,No,—
+,P6_55,Internal Carbon Price INR per tCO2e,INR/tCO2e,—,—,—,—,—,—,—,—,—
+,P6_56,Cement Specific Energy Consumption GJ/tonne,GJ/t,—,0.000333,300,—,—,—,—,—,—
+,P6_57,Specific CO2 per tonne Cement,kgCO2/t,—,660,—,—,—,—,—,—,—
+,P6_58,Clinker Factor %,%,—,80,5,—,—,0.5,—,—,—
+,P6_59,Alternative Fuel Rate %,%,9.2,30,—,6.3,—,—,8.5,—,—
+,P6_60,Waste Co-processing MT,MT,—,2000000,—,—,—,—,—,—,—
+,P6_61,Fresh Water Intensity (per tonne product),L/t,—,497,—,20,—,—,—,—,—
+,P6_62,Rainwater Harvesting Capacity ML,ML,—,10000000,—,—,—,—,—,—,—
+,P6_63,Effluent Treatment Plants,number,—,21,—,—,—,—,0,—,—
+,P6_64,Effluent Compliance %,%,—,—,—,—,—,—,—,—,—
+,P6_65,Noise Level Compliance %,%,—,—,—,—,—,—,—,—,—
+,P6_66,Environmental Fines INR,INR,—,0,—,—,—,—,—,—,—
+,P6_67,Environmental Non-Compliance Instances,number,—,0,—,—,—,—,—,—,—
+,P6_68,Spills / Leaks Incidents,number,—,0,—,—,—,—,—,—,—
+,P6_69,Spill Volume Recovered %,%,—,—,—,—,—,—,—,—,—
+,P6_70,Scope 1 + 2 Combined tCO2e,tCO2e,—,4500000,—,—,—,—,—,—,—
+,P6_71,GHG Verification/Assurance Level,text,"Independent Assurance Statement
+# Management's Responsibility
+# Scope and Boundary
+ACC Limited
+INDEPENDENT ASSURANCE STATEMENT
+TOV
+INDIA
+TUV NORD GROUP
+Independent Assurance Statement
+The Directors and Management,
+ACC Limited,
+121, Maharshi Karve Road,
+Mumbai - 400 020, India.
+ACC Limited (hereafter 'ACC') commissioned TUV India Private Limited (TUVI) to conduct independen
+external assurance of non-financial information disclosed in ACC's Integrated Report (hereinafter 'ths
+Report') based on the principles of the IIRC Integrated Reporting Framework and Global Reporting Initiative
+(GRl) standards. The reporting period runs from January 1, 2022, to March 31, 2023. This engagemen
+comprised ""limited assurance"" of ACC's sustainability information following the ISAE 300o (Revised
+standard applied for assurance of the Report
+Management's Responsibility
+ACC has developed the <IR> Report content and is responsible for identifying materiality, and related
+sustainability issues, establishing, reporting performance management, data management, and quality.
+The management of ACC is responsible for the information provided in the <IR> Report and the process
+of collecting, analysing, and reporting the information presented in web-based and printed Reports,
+including website maintenance and its integrity. The ACC's management is responsible for accurately
+preparing the <IR> Report following the applied criteria so that it is free of intended or unintended material
+misstatements. ACC will be responsible for archiving and reproducing the disclosed data for the
+stakeholders upon request.
+Scope and Boundary.
+In particular, the assurance engagement included the following:
+Verification of the application of the Report content and principles as mentioned in the Global
+Reporting Initiative (GRl) Standards, and the quality of information presented in the Report over
+the reporting period;
+2.
+Review of the policies, initiatives, practices, and performance described in the Report
+3.
+Review of the non-financial disclosures made in the Report against the requirements of the GRI
+Standards
+4.
+Verification of the reliability of the GRl Standards Disclosure on environmental and social topics
+5.
+The specified information was selected based on the materiality determination and needs to be
+meaningful to the intended users.
+TUVI has verified the below-mentioned disclosures given in the Report as per GRI Std 2021:
+Topic
+Indicator
+GRI Disclosure
+Governance
+Governance structure and composition
+2-9
+Materiality
+Disclosures on material topics
+3-1 to 3-3
+Economic
+Procurement Practices
+204-1
+303-3
+Water
+Water withdrawal
+Water discharge
+303-4
+Water consumption
+303-5
+Waste
+Waste generated
+306-3
+Waste diverted from disposal
+306-4
+Emissions
+Direct (Scope 1) GHG",Third-Party,—,"Independent Assurance Statement
+# Management's Responsibility
+# Scope and Boundary
+Ambuja Cements Limited
+INDEPENDENT ASSURANCE STATEMENT
+TUV.
+INDIA
+TUVNORD GROUP
+Independent Assurance Statement.
+The Directors and Management,.
+Ambuja Cements Limited
+Adani Corporate House
+Shantigram, S. G. Highway, Khodiyar, Ahmedabad - 382 421, Gujarat, India.
+Ambuja Cements Limited (hereafter 'ACL') commissioned TUV India Private Limited (TUVI) to conduct
+independent external assurance of non-financial information disclosed in ACL's Integrated Report
+(hereinafter 'the Report') based on the principles of the llRC Integrated Reporting Framework and Global
+Reporting Initiative (GRi) standards. The reporting period runs from January 1, 2022, to March 31, 2023.
+This engagement comprised ""limited assurance"" of ACL's sustainability information following the ISAE 3000
+(Revised) standard applied for assurance of the Report..
+Management's Responsibility.
+ACL has developed the <IR> Report content and is responsible for identifying materiality, and related
+sustainability issues, establishing, reporting performance management, data management, and quality. The
+management of ACL is responsible for the information provided in the <IR> Report and the process of
+collecting, analysing, and reporting the information presented in web-based and printed Reports, including
+website maintenance and its integrity. The ACL's management is responsible for accurately preparing the
+<IR> Report following the applied criteria so that it is free of intended or unintended material misstatements.
+ACL will be responsible for archiving and reproducing the disclosed data for the stakeholders upon request.
+Scope and Boundary
+In particular, the assurance engagement included the following:
+Verification of the application of the Report content, and principles as mentioned in the Global.
+Reporting Initiative (GRl) Standards, and the quality of information presented in the Report over the
+reporting period;
+Review of the policies, initiatives, practices and performance described in the Report;
+Review of the non-financial disclosures made in the Report against the requirements of the GRI
+Standards
+Verification of the reliability of the GRI Standards Disclosure on environmental and social topics
+4.
+5.
+Specified information was selected based on the materiality determination and needs to be.
+meaningful to the intended users;
+Confirmation of the fulfilment of the GRI Standards and IIRC framework
+TUVI has verified the below-mentioned disclosures given in the Report as per GRI Std 2021:
+Topic
+Indicator
+GRI Disclosure
+Governance
+Governance structure and composition
+2-9
+Materiality
+Disclosures on material topics
+3-1 to 3-3
+Economic
+Procurement Practices
+204-1
+Water
+Water withdrawal
+303-3
+Water discharge
+303-4
+Water consumption
+303-5
+Waste
+306-3
+Waste diverted from disposal.
+306-4
+Emissions
+Direct (Scope 1) GHG",—,—,—,—,—
+,P6_72,TCFD Aligned Disclosure,Y/N,—,Yes,—,—,—,—,—,—,—
+,P6_73,Transition Risk Assessment,Y/N,—,—,—,—,—,—,—,—,—
+,P6_74,Physical Climate Risk Assessment,Y/N,—,—,—,—,—,—,—,—,—
+,P6_75,Green Chemistry / Solvent Reduction %,%,—,—,—,—,—,—,—,—,—
+,P6_76,Refrigerant Emissions (ODS) MT CO2e,tCO2e,—,—,—,—,—,—,—,—,—
+,P6_77,Environmental CapEx INR Cr,INR Cr,173,2,2024,2,6.62,2.93,2,2,2
+,P6_78,Environmental OpEx INR Cr,INR Cr,—,—,—,—,—,—,—,—,—
+,P6_79,EMS Certification (ISO 14001),Y/N,—,—,—,—,—,—,—,—,—
+,P6_80,Third-Party Environmental Audit,Y/N,—,—,—,—,—,—,—,—,—
+Section C — PP7,P7_01,Trade/Industry Association Memberships,number,—,—,—,—,—,—,—,—,—
+,P7_02,Policy Advocacy Topics,text,"Climate Change, Sustainable Development Goals (SDGs), Energy Transition",—,—,"Climate change mitigation, Sustainable infrastructure development, Green energy adoption",—,"Climate Change, Sustainable Development Goals, Carbon Neutrality",Policy advocacy topics not specified,—,"Sustainable development, Climate change mitigation, Energy efficiency"
+,P7_03,Anti-Competitive Behaviour Cases,number,0,5,5,0,5,0,0,—,0
+,P7_04,Cartel / Price-Fixing Cases,number,0,—,—,0,—,0,—,—,0
+,P7_05,Fines for Anti-Trust INR,INR,—,—,—,—,—,—,—,—,—
+,P7_06,Lobbying Disclosures Made,Y/N,Yes,—,—,—,—,Yes,—,—,Yes
+,P7_07,Industry Bodies with Conflicting Interests,number,—,—,—,—,—,—,—,—,—
+,P7_08,Policy Positions Published,Y/N,Yes,—,—,No,—,Yes,—,—,Yes
+,P7_09,Regulatory Non-Compliance Fines INR,INR,—,—,—,—,—,—,—,—,—
+,P7_10,Engagement with Govt on Sustainability Policy,Y/N,Yes,—,—,Yes,—,Yes,—,—,Yes
+Section C — PP8,P8_01,Input Sourced from MSMEs %,%,—,1.66,1.66,—,2.24,23.99,4.95,—,—
+,P8_02,Input Sourced Locally %,%,—,—,—,—,—,—,—,90,—
+,P8_03,Jobs Created in Rural Areas,number,—,—,—,—,—,—,—,—,—
+,P8_04,Livelihood Programs Beneficiaries,number,—,—,—,16999,—,2022,9000,—,—
+,P8_05,Farmer Producer Organisations Supported,number,—,—,—,—,—,—,—,—,—
+,P8_06,Tribal / SC / ST Community Support INR Cr,INR Cr,2022,500410,500410,19,500425,2024,2023,400,2025
+,P8_07,Affordable Products / Pricing Policy,Y/N,—,—,Yes,—,Yes,—,Yes,—,Yes
+,P8_08,Financial Inclusion Initiatives,Y/N,—,—,Yes,—,Yes,—,Yes,—,Yes
+,P8_09,Skill Development Beneficiaries,number,—,—,20222,—,—,—,—,—,—
+,P8_10,Vocational Training Centers,number,—,—,—,—,—,—,—,—,—
+,P8_11,Women Entrepreneurs Supported,number,—,—,—,—,—,—,—,—,—
+,P8_12,Education Programs Beneficiaries,number,—,—,—,36597,—,2022,—,—,0
+,P8_13,Healthcare Access Programs,number,—,—,—,—,—,—,—,—,—
+,P8_14,Drinking Water Access Projects,number,—,—,—,—,—,—,—,—,—
+,P8_15,Sanitation Projects Beneficiaries,number,—,—,—,—,—,76,26734,—,—
+,P8_16,Grievances on Inclusive Growth,number,—,—,0,—,0,—,—,—,—
+,P8_17,Digital Inclusion Programs,number,—,—,—,—,—,—,—,—,—
+,P8_18,MSME Development Programs,number,—,—,—,—,—,—,—,—,—
+,P8_19,Labour Market Insertion Programs,number,—,—,—,—,—,—,—,—,—
+,P8_20,Inclusive Procurement Policy,Y/N,—,—,—,—,—,—,—,—,—
+Section C — PP9,P9_01,Consumer Complaints Received,number,2022,4,7,7,4,2,2,2023,—
+,P9_02,Consumer Complaints Resolved %,%,—,—,—,—,—,—,—,—,—
+,P9_03,Consumer Complaints Pending,number,—,—,—,—,—,—,—,—,—
+,P9_04,Product Recalls,number,4,5,0,0,5,5,5,5,—
+,P9_05,Regulatory Actions for Product Safety,number,—,—,0,0,—,—,—,—,—
+,P9_06,Customer Satisfaction Score,score,—,—,—,—,—,—,—,—,—
+,P9_07,Privacy Complaints Received,number,—,—,—,—,—,—,—,—,—
+,P9_08,Data Breaches,number,0,0,0,0,—,0,—,0,—
+,P9_09,Advertising Complaints,number,—,—,0,—,—,0,—,0,—
+,P9_10,Consumer Awareness Programs,number,—,—,—,—,—,—,—,—,—
+,P9_11,Product Labelling Compliance %,%,—,—,—,—,—,—,—,—,—
+,P9_12,E-Commerce Grievances,number,—,—,—,—,—,—,—,—,—
+,P9_13,Product Safety Incidents,number,—,—,—,—,—,—,—,—,—
+,P9_14,Warranty Claims Settled,number,—,—,—,—,—,—,—,—,—
+,P9_15,Consumer Protection Policy,Y/N,No,Yes,Yes,No,—,Yes,—,Yes,—
+Section A,A26,Number of Joint Ventures,number,21,23,23,21,23,21,21,23,2
+,A27,Associate Companies Count,number,—,2023,—,—,2023,2024,—,—,—
+,A28,Total Headcount (Employees + Workers),number,—,—,—,—,—,—,—,—,—
+,A29,Median Employee Remuneration INR,INR,—,—,6,—,—,6,—,—,—
+,A30,GRI / SASB / TCFD Aligned,text,gri,gri,gri,gri,gri,—,gri,gri,gri
+Section B,B21,External Assurance on BRSR,Y/N,No,No,—,—,No,—,No,—,—
+,B22,Assurance Provider Name,text,the external agency and Assurance certificate is en,—,—,"the external agency and
+Assurance certificate is en",—,—,—,—,—
+,B23,ESG Rating / Score,text,the,the,lac,our,the,a,unf,unf,Pro
+,B24,CDP Disclosure Score,text,—,—,—,Not Reported,—,—,—,—,—
+,B25,UN SDG Alignment (Goals),text,—,—,—,Not Reported,—,—,—,—,—
+Section C — PP1,P1_21,Ethics Hotline / Helpline Available,Y/N,No,—,—,Yes,—,Yes,No,Yes,—
+Section C — PP3,P3_51,Employee Benefits Cost % of Payroll,%,—,—,—,—,—,—,—,—,—
+,P3_52,Succession Planning Coverage %,%,—,—,—,—,—,—,—,—,—
+Section C — PP6,P6_81,Biofuel / Biomass Energy GJ,GJ,—,—,—,—,—,—,—,—,—
+,P6_82,Waste Heat Recovery GJ,GJ,—,—,—,—,—,—,—,—,—
+,P6_83,Carbon Credits / RECs Purchased,number,11,2024,24,8,11,283850,8000,8000,0
+,P6_84,Methane Emissions MT CO2e,tCO2e,—,—,—,—,—,—,—,—,—
+Section C — PP8,P8_21,CSR Focus Areas,text,—,Not provided in the document excerpt.,Not provided in the excerpt.,—,—,—,—,—,—
+,P8_22,Social Audit Conducted,Y/N,—,—,—,—,—,—,—,—,—
+Section C — PP9,P9_16,Digital / Cyber Security Policy,Y/N,Yes,Yes,Yes,No,—,Yes,—,Yes,—
+,P9_17,Grievance Redressal Mechanism (P9),Y/N,Yes,Yes,Yes,—,—,Yes,—,Yes,—
